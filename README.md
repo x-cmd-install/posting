@@ -36,22 +36,22 @@ Total: **464,552** lines of code across **575** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 12,672 · **Forks**: 297 · **Open issues**: 189 · **Contributors**: 31
+- **Stars**: 12,674 · **Forks**: 298 · **Open issues**: 190 · **Contributors**: 31
 
 ## Totals (cumulative)
 
-- **Releases**: 51 · **Merged PRs**: 95 · **Open PRs**: 22 · **Closed issues**: 126 · **Open issues**: 63 · **Commits**: 1832
+- **Releases**: 51 · **Merged PRs**: 95 · **Open PRs**: 23 · **Closed issues**: 126 · **Open issues**: 64 · **Commits**: 1832
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 1 | 4 | 0 | 2 | 0 |
-| last60d | 2026-10-06 | 2 | 3 | 10 | 1 | 5 | 87 |
-| 90d | 2026-09-06 | 5 | 17 | 12 | 2 | 5 | 481 |
-| last180d | 2026-06-08 | 5 | 20 | 15 | 5 | 9 | 484 |
-| 360d | 2025-12-10 | 6 | 28 | 18 | 13 | 16 | 506 |
-| last720d | 2024-12-15 | 21 | 59 | 21 | 64 | 57 | 922 |
+| 30d | 2026-11-06 | 0 | 1 | 5 | 0 | 3 | 0 |
+| last60d | 2026-10-07 | 2 | 3 | 11 | 1 | 5 | 87 |
+| 90d | 2026-09-07 | 5 | 17 | 13 | 1 | 6 | 481 |
+| last180d | 2026-06-09 | 5 | 20 | 16 | 5 | 10 | 484 |
+| 360d | 2025-12-11 | 6 | 28 | 19 | 13 | 17 | 506 |
+| last720d | 2024-12-16 | 21 | 59 | 22 | 64 | 58 | 922 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for posting lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:53:18Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:37:13Z._
