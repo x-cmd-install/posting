@@ -14,13 +14,13 @@ x install posting
 
 ## Code insight
 
-Total: **497,829** lines of code across **594** files in the top 5 languages.
+Total: **498,136** lines of code across **595** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Svg | 358,479 | 101 | 707 | 167 |
+| Svg | 358,477 | 101 | 707 | 167 |
 | Json | 66,784 | 0 | 0 | 71 |
-| Go | 52,576 | 3,030 | 3,536 | 238 |
+| Go | 52,885 | 3,050 | 3,571 | 239 |
 | Python | 15,421 | 439 | 2,687 | 112 |
 | Css | 1,719 | 88 | 354 | 6 |
 
@@ -32,7 +32,7 @@ Total: **497,829** lines of code across **594** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v3.0.0-beta.1` (2026-10-05)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-09
 
 ## Popularity
 
@@ -40,18 +40,18 @@ Total: **497,829** lines of code across **594** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 51 · **Merged PRs**: 95 · **Open PRs**: 22 · **Closed issues**: 126 · **Open issues**: 64 · **Commits**: 1837
+- **Releases**: 51 · **Merged PRs**: 95 · **Open PRs**: 22 · **Closed issues**: 126 · **Open issues**: 64 · **Commits**: 1842
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 1 | 4 | 0 | 2 | 5 |
-| last60d | 2026-10-10 | 2 | 2 | 10 | 1 | 4 | 10 |
-| 90d | 2026-09-10 | 5 | 16 | 12 | 1 | 6 | 485 |
-| last180d | 2026-06-12 | 5 | 20 | 15 | 5 | 10 | 489 |
-| 360d | 2025-12-14 | 6 | 27 | 18 | 13 | 15 | 509 |
-| last720d | 2024-12-19 | 21 | 59 | 21 | 64 | 58 | 927 |
+| 30d | 2026-11-10 | 0 | 1 | 4 | 0 | 2 | 10 |
+| last60d | 2026-10-11 | 2 | 2 | 10 | 1 | 4 | 15 |
+| 90d | 2026-09-11 | 5 | 16 | 12 | 1 | 6 | 490 |
+| last180d | 2026-06-13 | 5 | 20 | 15 | 5 | 10 | 494 |
+| 360d | 2025-12-15 | 6 | 27 | 18 | 13 | 15 | 514 |
+| last720d | 2024-12-20 | 21 | 59 | 21 | 64 | 58 | 932 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for posting lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:49:59Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T15:20:37Z._
