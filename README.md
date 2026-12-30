@@ -36,34 +36,22 @@ Total: **496,462** lines of code across **648** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 12,714 · **Forks**: 301 · **Open issues**: 190 · **Contributors**: 31
+- **Stars**: 12,712 · **Forks**: 302 · **Open issues**: 190 · **Contributors**: 31
 
 ## Totals (cumulative)
 
-- **Releases**: 51 · **Merged PRs**: 98 · **Open PRs**: 26 · **Closed issues**: 126 · **Open issues**: 64 · **Commits**: 1851
+- **Releases**: 51 · **Merged PRs**: 98 · **Open PRs**: 27 · **Closed issues**: 126 · **Open issues**: 64 · **Commits**: 1851
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 3 | 6 | 0 | 1 | 15 |
-| last60d | 2026-10-30 | 0 | 4 | 9 | 1 | 3 | 15 |
-| 90d | 2026-09-30 | 4 | 11 | 16 | 1 | 6 | 113 |
-| last180d | 2026-07-02 | 5 | 23 | 18 | 5 | 9 | 499 |
-| 360d | 2026-01-03 | 6 | 29 | 22 | 12 | 15 | 518 |
-| last720d | 2025-01-08 | 21 | 62 | 25 | 61 | 58 | 941 |
-
-## Distribution status
-
-Reported by **19** distros on [repology.org](https://repology.org/project/posting). **11** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.11.2` | ✅ latest |
-| Debian 14 | `2.11.2` | ✅ latest |
-| Ubuntu 26.04 LTS | `2.9.2` | ⚠️ outdated |
-| Homebrew | `2.11.2` | ✅ latest |
-| Nix unstable | `2.11.2` | ✅ latest |
+| 30d | 2026-11-30 | 0 | 3 | 7 | 0 | 1 | 15 |
+| last60d | 2026-10-31 | 0 | 4 | 10 | 1 | 3 | 15 |
+| 90d | 2026-10-01 | 4 | 8 | 17 | 1 | 6 | 113 |
+| last180d | 2026-07-03 | 5 | 23 | 18 | 5 | 9 | 499 |
+| 360d | 2026-01-04 | 6 | 28 | 23 | 12 | 15 | 518 |
+| last720d | 2025-01-09 | 21 | 62 | 26 | 61 | 58 | 941 |
 
 ## Improve this data
 
@@ -74,4 +62,4 @@ Install metadata for posting lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:16:17Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:15:44Z._
